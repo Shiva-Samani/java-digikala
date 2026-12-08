@@ -18,57 +18,137 @@
     </a>
 
 
-    <!-- =================   کارت‌های میانبر + جستجو================= -->
-    <div class="lg:hidden sticky top-0 z-50 w-full bg-[#f1f2f4] shadow-[0_2px_6px_rgba(0,0,0,0.06)]">
+    <!-- ================= کارت‌های میانبر + جستجو موبایل ================= -->
 
-        <!-- کارت‌های میانبر -->
-        <div class="flex flex-row gap-2 overflow-x-auto px-3 py-2">
+<div class="lg:hidden sticky top-0 z-50 w-full bg-[#f1f2f4] shadow-[0_2px_6px_rgba(0,0,0,0.06)]">
 
-            <a href="#" class="shrink-0 w-[calc((100%-48px)/4)] h-[100px] rounded-[20px] border border-[#e0e0e2] bg-white flex items-center justify-center">
-                <img src="./public/imegs/مبایل/6.jpg" alt="دسته‌بندی" class="w-12 h-12 object-contain">
-            </a>
+    <!-- کارت‌های میانبر -->
+    <div class="flex flex-row gap-2 overflow-x-auto px-3 py-2">
 
-            <a href="#" class="shrink-0 w-[90px] h-[100px] rounded-[20px] bg-[#ef1744] flex flex-col items-center justify-center gap-2">
-                <img src="./public/imegs/مبایل/1.jpg" alt="دیجی‌کالا" class="w-12 h-12 object-contain">
-                <span class="text-white text-sm whitespace-nowrap">دیجی‌کالا</span>
-            </a>
+        <!-- دسته‌بندی کالاها -->
+        <button
+            id="mobile-cat-btn"
+            type="button"
+            class="shrink-0 w-[90px] h-[100px] rounded-[20px] border border-[#e0e0e2] bg-white flex flex-col items-center justify-center gap-2 cursor-pointer">
 
-            <a href="#" class="shrink-0 w-[90px] h-[100px] rounded-[20px] border border-[#e0e0e2] bg-white flex flex-col items-center justify-center gap-2">
-                <img src="./public/imegs/مبایل/2.jpg" alt="خرید سریع" class="w-12 h-12 object-contain">
-                <span class="text-[#ef1744] text-xs whitespace-nowrap">سوپر مارکت</span>
-            </a>
+            <img
+                src="./public/imegs/مبایل/6.jpg"
+                alt="دسته‌بندی کالاها"
+                class="w-12 h-12 object-contain">
 
-            <a href="#" class="shrink-0 w-[90px] h-[100px] rounded-[20px] border border-[#e0e0e2] bg-white flex flex-col items-center justify-center gap-2">
-                <img src="./public/imegs/مبایل/3.jpg" alt="کف کارمزد" class="w-12 h-12 object-contain">
-                <span class="text-[#ef1744] text-xs whitespace-nowrap">طلا و نفره</span>
-            </a>
+            <span class="text-[#333] text-xs whitespace-nowrap">
+                دسته‌بندی کالاها
+            </span>
 
-            <a href="#" class="shrink-0 w-[90px] h-[100px] rounded-[20px] border border-[#e0e0e2] bg-white flex flex-col items-center justify-center gap-2">
-                <img src="./public/imegs/مبایل/4.gif" alt="بازار" class="w-12 h-12 object-contain">
-                <span class="text-black text-sm">بازار</span>
-            </a>
+        </button>
 
-        </div>
 
-        <!-- جستجو و زنگ -->
-        <div class="flex items-center gap-2 px-3 py-2">
+        <!-- دیجی‌کالا -->
+        <a href="#"
+           class="shrink-0 w-[90px] h-[100px] rounded-[20px] bg-[#ef1744] flex flex-col items-center justify-center gap-2">
 
-            <div class="flex-1 min-w-0 h-[58px] rounded-full border border-[#e0e0e2] bg-white flex items-center px-3 gap-2">
-                <img src="./public/imegs/loupe-search-svgrepo-com.svg" alt="جستجو" class="w-6 h-6 shrink-0">
-                <div class="flex-1 min-w-0 text-right text-sm text-[#a1a3a8] whitespace-nowrap">
-                    جستجو در <span class="text-[#ef1744] font-bold">دیجی‌کالا</span>
-                </div>
-            </div>
+            <img
+                src="./public/imegs/مبایل/1.jpg"
+                alt="دیجی‌کالا"
+                class="w-12 h-12 object-contain">
 
-            <button type="button" class="w-[58px] h-[58px] shrink-0 rounded-full border border-[#e0e0e2] bg-white flex items-center justify-center">
-                <img src="./public/imegs/notification-bell-svgrepo-com.svg" alt="اعلان‌ها" class="w-7 h-7">
-            </button>
+            <span class="text-white text-sm whitespace-nowrap">
+                دیجی‌کالا
+            </span>
 
-        </div>
+        </a>
+
+
+        <!-- سوپرمارکت -->
+        <a href="#"
+           class="shrink-0 w-[90px] h-[100px] rounded-[20px] border border-[#e0e0e2] bg-white flex flex-col items-center justify-center gap-2">
+
+            <img
+                src="./public/imegs/مبایل/2.jpg"
+                alt="سوپرمارکت"
+                class="w-12 h-12 object-contain">
+
+            <span class="text-[#ef1744] text-xs whitespace-nowrap">
+                سوپر مارکت
+            </span>
+
+        </a>
+
+
+        <!-- طلا و نقره -->
+        <a href="#"
+           class="shrink-0 w-[90px] h-[100px] rounded-[20px] border border-[#e0e0e2] bg-white flex flex-col items-center justify-center gap-2">
+
+            <img
+                src="./public/imegs/مبایل/3.jpg"
+                alt="طلا و نقره"
+                class="w-12 h-12 object-contain">
+
+            <span class="text-[#ef1744] text-xs whitespace-nowrap">
+                طلا و نقره
+            </span>
+
+        </a>
+
+
+        <!-- بازار -->
+        <a href="#"
+           class="shrink-0 w-[90px] h-[100px] rounded-[20px] border border-[#e0e0e2] bg-white flex flex-col items-center justify-center gap-2">
+
+            <img
+                src="./public/imegs/مبایل/4.gif"
+                alt="بازار"
+                class="w-12 h-12 object-contain">
+
+            <span class="text-black text-sm">
+                بازار
+            </span>
+
+        </a>
 
     </div>
 
 
+    <!-- جستجو و زنگ اعلان -->
+    <div class="flex items-center gap-2 px-3 py-2">
+
+        <!-- کادر جستجو -->
+        <div
+            id="mobile-search-box"
+            class="relative flex-1 min-w-0 h-[58px] rounded-full border border-[#e0e0e2] bg-white flex items-center px-3 gap-2">
+
+            <img
+                src="./public/imegs/loupe-search-svgrepo-com.svg"
+                alt="جستجو"
+                class="w-6 h-6 shrink-0">
+
+            <input
+                id="mobile-search"
+                type="text"
+                placeholder="جستجو در دیجی‌کالا"
+                autocomplete="off"
+                class="flex-1 min-w-0 h-full border-none outline-none bg-transparent text-sm text-right">
+
+        </div>
+
+
+        <!-- زنگ اعلان -->
+        <button
+            type="button"
+            class="w-[58px] h-[58px] shrink-0 rounded-full border border-[#e0e0e2] bg-white flex items-center justify-center">
+
+            <img
+                src="./public/imegs/notification-bell-svgrepo-com.svg"
+                alt="اعلان‌ها"
+                class="w-7 h-7">
+
+        </button>
+
+    </div>
+
+</div>
+
+   
     <!-- =================  انتخاب آدرس  ================= -->
     <div class="lg:hidden flex items-center gap-2 px-5 py-3 text-[#8b572a] bg-[#f1f2f4]">
         <img src="./public/imegs/مبایل/images7.jpg" alt="موقعیت مکانی" class="w-6 h-6 object-contain shrink-0">
@@ -3670,6 +3750,7 @@
 <script type="module" src="/src/countdown.js"></script>
 <script type="module" src="/src/search.js"></script>
 <script type="module" src="/src/login.js"></script>
+<script type="module" src="/src/mobile.js"></script>
 
 <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
 

@@ -1,7 +1,7 @@
 // src/menu.js
 // منوی دسته‌بندی کالاها - (دسکتاپ)
 
-const categories = [
+export const categories = [
   {
     title: "موبایل",
     groups: [
